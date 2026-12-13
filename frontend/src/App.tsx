@@ -6,6 +6,7 @@ import { queryClient } from './api/queryClient'
 import { AppPurposeBar } from './components/AppPurposeBar'
 import { TranslatePanel } from './components/TranslatePanel'
 import { useAppConfig } from './hooks/useAppConfig'
+import { AppHelp } from './help/AppHelp'
 import { LanguageProvider, useT } from './i18n/LanguageContext'
 
 function AppContent() {
@@ -40,6 +41,7 @@ function AppContent() {
       }}
       signOutLabel={t('appheader.sign_out')}
       headerActions={<AppPurposeBar required={purposeRequired(config)} />}
+      help={<AppHelp />}
     >
       <div className="flex min-h-full flex-col p-8">
         <PageHeader title={t('page.title')} caption={t('page.caption')} />

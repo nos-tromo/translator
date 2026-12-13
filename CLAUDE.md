@@ -285,6 +285,15 @@ The frontend (`frontend/`, a separate Vite/React project) never imports
   `ENDPOINT_ACTIONS` (`audited()` refuses any other), and a request the
   browser would make without `fetch` (a download link, a media element) must
   become a `fetch` through the wrapper, or it cannot carry the purpose.
+- **The user guide ships with the app, and changes with it.** The header's
+  question mark (`frontend/src/help/AppHelp.tsx`, in `AppShell`'s `help` slot)
+  opens `frontend/src/help/de.md` or `en.md` in the UI language. It is written
+  for users, not operators. A change to what a user sees or does updates both
+  files in the same PR. Bold marks the UI's own words and quotation marks its
+  messages; `help.test.tsx` checks both against the catalogs, and the two files
+  for the same outline. State no limit or period that a host can set.
+  `/translator/#help` opens the guide directly, and the portal (edge-plane)
+  links there.
 
 ## Environment example
 

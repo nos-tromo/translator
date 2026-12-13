@@ -26,6 +26,10 @@ export const de: Strings = {
   'purpose.error_header': 'Zusammen zu lang zum Senden. Bitte kürzen Sie eines der Felder.',
   'purpose.error_empty': 'Bitte geben Sie ein Aktenzeichen oder eine Begründung an.',
 
+  // help (the guide itself: src/help/de.md)
+  'help.title': 'Anleitung',
+  'help.close': 'Schließen',
+
   // page
   'page.title': 'Übersetzen',
   'page.caption': 'Textübersetzung',
