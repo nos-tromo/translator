@@ -25,11 +25,11 @@ the text that is there. You can edit it before you translate.
 The **Source language** is set to **Auto-detect**. After translating, a line
 below the fields shows the **Detected source language**.
 
-Choose the language yourself if
+Choose the language yourself in these cases:
 
-- the detected language is wrong,
-- the text is very short,
-- the text mixes languages. Only its beginning counts for the detection.
+- The detected language is wrong.
+- The text is very short.
+- The text mixes languages. Only its beginning counts for the detection.
 
 ## Translating again
 
@@ -53,7 +53,7 @@ required**, the app translates only after you have stated one.
 - Check every translation. The AI model can make mistakes, for example with
   names, numbers, negations and technical terms. Have a binding version checked
   by someone who knows both languages.
-- translator stores neither your text nor the translation. When you reload or
+- Neither your text nor the translation is stored. When you reload or
   close the page, both are gone. Copy what you want to keep first.
 
 ## When something does not work

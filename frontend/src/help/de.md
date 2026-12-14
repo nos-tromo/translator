@@ -1,74 +1,76 @@
-## Wofür ist translator?
+## Überblick
 
-translator übersetzt Text von einer Sprache in eine andere. Den Text geben Sie
-ein oder laden ihn aus einer Textdatei (`.txt`). Die Übersetzung erstellt ein
-KI-Modell.
+Mit translator übersetzen Sie Texte in eine andere Sprache. Den Text geben Sie
+direkt ein oder laden ihn aus einer Textdatei (`.txt`). Die Übersetzung erstellt
+ein KI-Modell.
 
 ## Erste Schritte
 
-1. Schreiben oder kopieren Sie den Text in das linke Feld.
-2. Wählen Sie unter **Zielsprache** die Sprache der Übersetzung. Die Liste
-   nennt die Sprachen auf Englisch, zum Beispiel German für Deutsch.
+1. Geben Sie den Text in das linke Feld ein oder fügen Sie ihn aus der
+   Zwischenablage ein.
+2. Wählen Sie unter **Zielsprache** die gewünschte Sprache aus. Die Sprachen
+   sind auf Englisch aufgeführt, zum Beispiel `German` für Deutsch.
 3. Klicken Sie auf **Übersetzen**. Die Übersetzung erscheint im rechten Feld.
-4. Kopieren Sie das Ergebnis mit dem Kopiersymbol neben **Zielsprache**.
+4. Kopieren Sie das Ergebnis über das Kopiersymbol neben **Zielsprache**.
 
-## Eine Textdatei laden
+## Textdatei laden
 
-Mit **.txt hochladen** übernehmen Sie den Inhalt einer Textdatei in das linke
-Feld. Er ersetzt den Text, der dort steht. Sie können ihn vor dem Übersetzen
-bearbeiten.
+Über **.txt hochladen** übernehmen Sie den Inhalt einer Textdatei in das linke
+Feld. Bereits vorhandener Text wird dabei ersetzt. Vor dem Übersetzen können Sie
+den Text noch bearbeiten.
 
-- Möglich sind nur reine Textdateien. Aus Word- oder PDF-Dateien kopieren Sie
-  den Text und fügen ihn ein.
-- Erscheinen statt Umlauten oder Sonderzeichen falsche Zeichen, speichern Sie
-  die Datei mit der Kodierung UTF-8 und laden Sie sie noch einmal.
+- Unterstützt werden ausschließlich reine Textdateien. Inhalte aus Word- oder
+  PDF-Dateien kopieren Sie und fügen sie in das Feld ein.
+- Werden Umlaute oder Sonderzeichen falsch dargestellt, speichern Sie die Datei
+  in der Kodierung UTF-8 und laden Sie sie erneut.
 
-## Die Ausgangssprache
+## Ausgangssprache
 
-Die **Ausgangssprache** steht auf **Automatisch erkennen**. Nach der Übersetzung
-zeigt eine Zeile unter den Feldern die **Erkannte Ausgangssprache**.
+Als **Ausgangssprache** ist **Automatisch erkennen** voreingestellt. Nach dem
+Übersetzen wird unter den Feldern die **Erkannte Ausgangssprache** angezeigt.
 
-Wählen Sie die Sprache selbst aus, wenn
+In folgenden Fällen empfiehlt es sich, die Sprache selbst auszuwählen:
 
-- die erkannte Sprache nicht stimmt,
-- der Text sehr kurz ist,
-- der Text mehrere Sprachen mischt. Für die Erkennung zählt nur der Anfang.
+- Die Sprache wurde falsch erkannt.
+- Der Text ist sehr kurz.
+- Der Text enthält mehrere Sprachen. Für die Erkennung wird nur der Textanfang
+  ausgewertet.
 
-## Noch einmal übersetzen
+## Erneut übersetzen
 
-Ändern Sie den Text oder eine Sprache, bleibt die alte Übersetzung stehen, bis
-Sie wieder auf **Übersetzen** klicken.
+Wenn Sie den Text oder eine der Sprachen ändern, bleibt die bisherige
+Übersetzung stehen, bis Sie erneut auf **Übersetzen** klicken.
 
-## Den Zweck angeben
+## Zweck angeben
 
-Oben in der Kopfzeile geben Sie an, wofür Sie die App benutzen:
+In der Kopfzeile geben Sie an, zu welchem Zweck Sie translator nutzen:
 
 1. Klicken Sie auf **Kein Zweck angegeben** oder **Zweck erforderlich**.
-2. Tragen Sie ein **Aktenzeichen**, eine **Begründung** oder beides ein.
+2. Geben Sie ein **Aktenzeichen**, eine **Begründung** oder beides ein.
 3. Klicken Sie auf **Speichern**.
 
-Der Zweck gilt für alle weiteren Übersetzungen und wird mit ihnen protokolliert.
-Ändern Sie ihn, wenn Sie an etwas anderem weiterarbeiten. Steht dort **Zweck
-erforderlich**, übersetzt die App erst nach der Angabe.
+Der Zweck gilt für alle nachfolgenden Übersetzungen und wird mit ihnen
+protokolliert. Passen Sie ihn an, sobald Sie an einem anderen Vorgang arbeiten.
+Wird **Zweck erforderlich** angezeigt, können Sie erst nach dieser Angabe
+übersetzen.
 
-## Gut zu wissen
+## Hinweise zur Nutzung
 
-- Prüfen Sie jede Übersetzung. Das KI-Modell kann Fehler machen, zum Beispiel
-  bei Namen, Zahlen, Verneinungen und Fachbegriffen. Ist eine Fassung
-  verbindlich, lassen Sie sie von einer Person prüfen, die beide Sprachen
-  beherrscht.
-- translator speichert weder Ihren Text noch die Übersetzung. Laden Sie die
-  Seite neu oder schließen Sie sie, sind beide weg. Kopieren Sie vorher, was
-  Sie behalten wollen.
+- Prüfen Sie jede Übersetzung. Das KI-Modell kann Fehler machen, insbesondere
+  bei Namen, Zahlen, Verneinungen und Fachbegriffen. Lassen Sie verbindliche
+  Fassungen von einer Person prüfen, die beide Sprachen beherrscht.
+- Weder Ihr Text noch die Übersetzung wird gespeichert. Beim Neuladen oder
+  Schließen der Seite gehen beide verloren. Kopieren Sie Texte, die Sie noch
+  benötigen, rechtzeitig.
 
-## Wenn etwas nicht klappt
+## Hilfe bei Problemen
 
-| Was Sie sehen | Was Sie tun können |
+| Problem | Lösung |
 |---|---|
-| **Übersetzen** lässt sich nicht anklicken | Das linke Feld ist leer, oder eine Übersetzung läuft noch. |
-| „Dienst nicht erreichbar“ | Prüfen Sie Ihre Verbindung und versuchen Sie es später noch einmal. |
-| „Etwas ist schiefgelaufen“ | Versuchen Sie es noch einmal. Bei einem langen Text hilft es, ihn in Abschnitten zu übersetzen. |
+| **Übersetzen** lässt sich nicht anklicken | Das linke Feld ist leer oder eine Übersetzung läuft noch. Geben Sie einen Text ein oder warten Sie, bis der Vorgang abgeschlossen ist. |
+| „Dienst nicht erreichbar“ | Prüfen Sie Ihre Verbindung und versuchen Sie es später erneut. |
+| „Etwas ist schiefgelaufen“ | Versuchen Sie es erneut. Längere Texte übersetzen Sie am besten abschnittsweise. |
 
-Kommen Sie nicht weiter, wenden Sie sich an den Support. Den Kontakt finden Sie
-auf der Startseite unter **Problem melden**. Zur Startseite kommen Sie oben
-links über **Übersicht**.
+Besteht das Problem weiterhin, wenden Sie sich an den Support. Die
+Kontaktmöglichkeit finden Sie auf der Startseite unter **Problem melden**. Zur
+Startseite gelangen Sie oben links über **Übersicht**.
