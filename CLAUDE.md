@@ -292,6 +292,7 @@ The frontend (`frontend/`, a separate Vite/React project) never imports
   files in the same PR. Bold marks the UI's own words and quotation marks its
   messages; `help.test.tsx` checks both against the catalogs, and the two files
   for the same outline. State no limit or period that a host can set.
+  In text a user reads the app is called Translator, with a capital T.
   `/translator/#help` opens the guide directly, and the portal (edge-plane)
   links there.
 

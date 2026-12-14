@@ -1,6 +1,6 @@
 ## Überblick
 
-Mit translator übersetzen Sie Texte in eine andere Sprache. Den Text geben Sie
+Mit Translator übersetzen Sie Texte in eine andere Sprache. Den Text geben Sie
 direkt ein oder laden ihn aus einer Textdatei (`.txt`). Die Übersetzung erstellt
 ein KI-Modell.
 
@@ -43,7 +43,7 @@ Wenn Sie den Text oder eine der Sprachen ändern, bleibt die bisherige
 
 ## Zweck angeben
 
-In der Kopfzeile geben Sie an, zu welchem Zweck Sie translator nutzen:
+In der Kopfzeile geben Sie an, zu welchem Zweck Sie Translator nutzen:
 
 1. Klicken Sie auf **Kein Zweck angegeben** oder **Zweck erforderlich**.
 2. Geben Sie ein **Aktenzeichen**, eine **Begründung** oder beides ein.

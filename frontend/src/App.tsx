@@ -30,7 +30,7 @@ function AppContent() {
   })
   return (
     <AppShell
-      title="translator"
+      title="Translator"
       version={data?.version ? `v${data.version}` : undefined}
       user={whoami?.display_name ?? whoami?.username ?? undefined}
       homeLabel={t('appheader.home')}

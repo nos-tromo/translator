@@ -1,7 +1,7 @@
-## What is translator for?
+## What is Translator for?
 
-translator translates text from one language into another. You type the text or
-load it from a text file (`.txt`). An AI model writes the translation.
+With Translator you translate text from one language into another. You type the
+text or load it from a text file (`.txt`). An AI model writes the translation.
 
 ## First steps
 
